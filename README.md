@@ -1,1 +1,3 @@
-# sistem_surat_online
+# Sistem Surat Online
+
+Project Laravel sistem surat online.
